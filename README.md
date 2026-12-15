@@ -3,6 +3,10 @@
 **Dataset:** GeoRIS-Bench 1.0, Mendeley Data, DOI [10.17632/td3w4cwbg5.1](https://doi.org/10.17632/td3w4cwbg5.1) · **Code:** this repository (working name in code and records: *CoupledRIS-Bench*)
 
 <p align="center">
+  <img src="assets/pipeline-overview.gif" alt="GeoRIS-Bench 1.0 Urban EM Digital Twin Pipeline Overview" width="100%">
+</p>
+
+<p align="center">
   <img src="docs/figures/georis-city.gif" width="49%" alt="Rotterdam scene: LoD2 buildings, terrain, base station, RIS and moving users">
   <img src="docs/figures/georis-nec-field.gif" width="49%" alt="NEC-2 scattered near field of the 64-wire 1-bit RIS">
 </p>
